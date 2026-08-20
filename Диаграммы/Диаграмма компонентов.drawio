@@ -1,0 +1,85 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.16 Chrome/132.0.6834.196 Electron/34.2.0 Safari/537.36" version="26.0.16">
+  <diagram name="Страница-1" id="33QDGnuAec3aQ_TmTFtI">
+    <mxGraphModel dx="1658" dy="828" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="main" value="app.py&lt;br&gt;(точка входа)" style="shape=component;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="120" y="80" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="login" value="LoginWindow&lt;br&gt;(views.py&lt;div&gt;utils.py)&lt;/div&gt;" style="shape=component;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="80" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mainwindow" value="MainWindow&lt;br&gt;(views.py&lt;div&gt;utils.py)&lt;/div&gt;" style="shape=component;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="520" y="80" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sandbox" value="Sandbox" style="shape=component;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="720" y="80" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="testcases" value="Тест-кейсы" style="shape=component;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="880" y="80" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="db" value="База данных&lt;br&gt;(PostgreSQL)" style="shape=cylinder;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="860" y="300" width="100" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="libs" value="" style="shape=partialRectangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="120" y="320" width="630" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lib_pyside6" value="PySide6" style="shape=component;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="150" y="340" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lib_psycopg2" value="psycopg2" style="shape=component;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="300" y="340" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lib_subprocess" value="subprocess&lt;br&gt;tempfile&lt;br&gt;sys" style="shape=component;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="600" y="340" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="2" style="endArrow=none;html=1;rounded=0;" parent="1" source="main" target="login" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3" style="endArrow=none;html=1;rounded=0;" parent="1" source="login" target="mainwindow" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4" style="endArrow=none;html=1;rounded=0;" parent="1" source="mainwindow" target="sandbox" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="1" source="db" target="testcases" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6" style="endArrow=none;html=1;rounded=0;entryX=0.222;entryY=0.015;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="mainwindow" target="db" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7" style="endArrow=none;html=1;rounded=0;" parent="1" source="login" target="db" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8" style="endArrow=none;dashed=1;html=1;rounded=0;" parent="1" source="login" target="lib_pyside6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9" style="endArrow=none;dashed=1;html=1;rounded=0;" parent="1" source="mainwindow" target="lib_pyside6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" style="endArrow=none;dashed=1;html=1;rounded=0;" parent="1" source="login" target="lib_psycopg2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" style="endArrow=none;dashed=1;html=1;rounded=0;" parent="1" source="mainwindow" target="lib_psycopg2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" style="endArrow=none;dashed=1;html=1;rounded=0;" parent="1" source="sandbox" target="lib_subprocess" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NJeYu0hTXBREQ_v16rnw-40" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Библиотеки&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="400" y="410" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="9VeqpZhKViBegnUrsma0-12" value="openpyxl&lt;div&gt;FPDF&lt;/div&gt;" style="shape=component;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="340" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="9VeqpZhKViBegnUrsma0-13" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="mainwindow" target="9VeqpZhKViBegnUrsma0-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="574" y="150" as="sourcePoint" />
+            <mxPoint x="397" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
